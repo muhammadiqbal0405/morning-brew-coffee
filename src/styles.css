@@ -272,6 +272,10 @@
 .nav-link.active {
   color: var(--foreground);
 }
+.navbar .nav-link[href="#home"],
+.navbar .nav-link[href="#story"] {
+  color: var(--ivory);
+}
 .nav-line {
   position: absolute;
   bottom: 4px;
