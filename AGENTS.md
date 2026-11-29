@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Preserve TanStack Start routing with a typed index wrapper and JSX presentation modules; this keeps the platform runtime compatible while honoring JSX for the website.
+- Keep product data in src/data and all business contact/location values in src/config/siteConfig.js; one configuration source prevents inconsistent public information.
+- Keep the requested long scrolling website at / with section anchors; the brief explicitly requires smooth in-page navigation.
+- Use the shared Button and Radix Dialog for interactions, CSS semantic tokens for visual design, and reduced-motion-aware Framer Motion for animation; accessibility and design stay consistent.
