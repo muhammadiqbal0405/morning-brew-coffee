@@ -272,7 +272,7 @@
 .nav-link.active {
   color: var(--foreground);
 }
-.navbar .nav-link {
+.navbar:not(.scrolled) .nav-link {
   color: var(--ivory);
 }
 .nav-line {
